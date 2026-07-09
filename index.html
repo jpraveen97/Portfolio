@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="J. Praveen - DevOps Engineer portfolio with projects in AWS, Docker, Kubernetes, Jenkins, Terraform and CI/CD." />
+  <title>J. Praveen | DevOps Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="loader"><div class="loader-ring"></div><span>Loading Portfolio</span></div>
+  <div class="cursor"></div><div class="cursor-dot"></div><div class="progress-bar" id="progressBar"></div><div class="mouse-glow"></div><canvas id="particles"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="navbar glass">
+      <a href="#home" class="logo">JP<span>.</span></a>
+      <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal-left">
+        <p class="eyebrow">AWS • Docker • Kubernetes • CI/CD • Jenkins • Terraform</p>
+        <h1>Hi, I am <span>J. Praveen</span></h1>
+        <h2><span id="typing"></span></h2>
+        <p class="hero-text">Junior DevOps Engineer focused on automation, Infrastructure as Code, containerized deployments and reliable cloud delivery workflows.</p>
+        <div class="hero-actions"><a href="assets/resume.pdf" download class="btn primary">Download Resume</a><a href="#contact" class="btn secondary">Contact Me</a></div>
+        <div class="socials"><a href="https://github.com/jpraveen97" target="_blank" rel="noopener">GitHub</a><a href="mailto:praveenjayakumar.0797@gmail.com">Email</a><a href="#projects">Projects</a></div>
+      </div>
+      <div class="hero-visual reveal-right"><div class="profile-card glass"><img src="images/profile.jpg" alt="J. Praveen profile photo" loading="lazy"><div class="orb"></div></div></div>
+    </section>
+
+    <section class="stats section compact">
+      <div class="stat glass reveal"><strong data-count="3">0</strong><span>Professional Roles</span></div>
+      <div class="stat glass reveal"><strong data-count="3">0</strong><span>DevOps Projects</span></div>
+      <div class="stat glass reveal"><strong data-count="8">0</strong><span>Core Tool Areas</span></div>
+      <div class="stat glass reveal"><strong data-count="5">0</strong><span>Years System Experience</span></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-title reveal"><p>About Me</p><h2>Profile, objective and background</h2></div>
+      <div class="about-grid">
+        <article class="glass card reveal-left"><h3>Biography</h3><p>Junior DevOps Engineer with hands-on experience in Linux administration, AWS Cloud, Jenkins, Docker, Kubernetes, Git and Terraform. Passionate about DevOps automation, Infrastructure as Code and scalable deployment workflows.</p><p>Previous background includes system engineering, user account management, troubleshooting, hardware support and freelance graphic design.</p></article>
+        <article class="glass card reveal"><h3>Career Objective</h3><p>To build reliable CI/CD pipelines, automate cloud infrastructure, containerize applications and support production-ready deployment environments.</p></article>
+        <article class="glass card reveal-right"><h3>Personal Details</h3><ul class="details"><li><b>Email:</b> praveenjayakumar.0797@gmail.com</li><li><b>Phone:</b> +91 8867705315</li><li><b>Location:</b> India</li><li><b>GitHub:</b> github.com/jpraveen97</li></ul></article>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills"><div class="section-title reveal"><p>Skills</p><h2>Technical strengths</h2></div><div class="skills-grid" id="skillsGrid"></div></section>
+
+    <section class="experience section" id="experience"><div class="section-title reveal"><p>Experience</p><h2>Professional timeline</h2></div><div class="timeline">
+      <div class="timeline-item reveal-left"><span></span><div class="glass"><h3>Junior DevOps Engineer</h3><p class="muted">Hourly Recruit Tech Labs</p><ul><li>Built CI/CD pipelines using Jenkins for automated build and deployment.</li><li>Containerized applications with Docker and deployed on Kubernetes.</li><li>Provisioned AWS infrastructure using Terraform IaC practices.</li><li>Used Linux administration, Bash scripting, Git and GitHub.</li></ul></div></div>
+      <div class="timeline-item reveal-right"><span></span><div class="glass"><h3>Graphic Designer</h3><p class="muted">Freelancing • Aug 2024 - Oct 2025 • India</p><ul><li>Designed logos, branding materials and digital creatives.</li><li>Supported marketing activities and product growth.</li></ul></div></div>
+      <div class="timeline-item reveal-left"><span></span><div class="glass"><h3>System Engineer</h3><p class="muted">Reflection Arts • Feb 2019 - Jun 2024 • India</p><ul><li>Managed user accounts, security groups and permission issues.</li><li>Installed enterprise applications and resolved daily login issues.</li><li>Assembled desktops, printers and routers and repaired hardware.</li></ul></div></div>
+    </div></section>
+
+    <section class="projects section" id="projects"><div class="section-title reveal"><p>Projects</p><h2>DevOps project work</h2></div><div class="filter reveal"><button class="active" data-filter="all">All</button><button data-filter="cicd">CI/CD</button><button data-filter="kubernetes">Kubernetes</button><button data-filter="aws">AWS</button></div><div class="project-grid">
+      <article class="project-card glass reveal" data-category="cicd"><img src="images/project1.png" alt="CI/CD project" loading="lazy"><div><h3>End to End CI/CD Pipeline for Java Web Application</h3><p>Jenkins pipeline for a Java Spring Boot application with GitHub webhooks, Maven build, Docker image creation and Kubernetes deployment.</p><div class="tags"><span>Linux</span><span>GitHub</span><span>Jenkins</span><span>Maven</span><span>Docker</span><span>Kubernetes</span></div><ul><li>Automated build and package flow.</li><li>Rolling updates with minimal downtime.</li><li>Troubleshot build and container issues.</li></ul><div class="project-actions"><a href="#" class="btn small">Live Demo</a><a href="https://github.com/jpraveen97" class="btn small secondary">GitHub</a></div></div></article>
+      <article class="project-card glass reveal" data-category="kubernetes"><img src="images/project2.png" alt="Kubernetes project" loading="lazy"><div><h3>Kubernetes Application Deployment & Management</h3><p>Managed containerized applications using Deployments, Services, Ingress, ConfigMaps and Secrets.</p><div class="tags"><span>Kubernetes</span><span>Docker</span><span>YAML</span><span>Ingress</span><span>Services</span></div><ul><li>Configured ClusterIP, NodePort and LoadBalancer.</li><li>Performed rolling updates and rollbacks.</li><li>Investigated pod failures using kubectl.</li></ul><div class="project-actions"><a href="#" class="btn small">Live Demo</a><a href="https://github.com/jpraveen97" class="btn small secondary">GitHub</a></div></div></article>
+      <article class="project-card glass reveal" data-category="aws"><img src="images/project3.png" alt="AWS Terraform project" loading="lazy"><div><h3>AWS Infrastructure Automation Using Terraform</h3><p>Provisioned reusable AWS infrastructure modules for EC2, VPC, subnets, security groups and internet gateway.</p><div class="tags"><span>AWS</span><span>Terraform</span><span>Linux</span><span>Git</span></div><ul><li>Used variables and outputs for reusable code.</li><li>Managed infrastructure updates with plan/apply.</li><li>Version-controlled Terraform configurations.</li></ul><div class="project-actions"><a href="#" class="btn small">Live Demo</a><a href="https://github.com/jpraveen97" class="btn small secondary">GitHub</a></div></div></article>
+    </div></section>
+
+    <section class="education section" id="education"><div class="section-title reveal"><p>Education & Certifications</p><h2>Learning path</h2></div><div class="edu-cert-grid"><div class="glass card reveal-left"><h3>BE in Mechanical Engineering</h3><p>Akshaya College of Engineering & Technology</p><p class="muted">2014 - 2018 • Coimbatore</p></div><div class="glass card reveal-right"><h3>Certifications</h3><p>Certificate details were not available in the uploaded resume. Add certificates here when available.</p></div></div></section>
+
+    <section class="achievements section"><div class="section-title reveal"><p>Achievements</p><h2>Highlights</h2></div><div class="achievement-grid"><div class="glass card reveal"><h3>Automation Focus</h3><p>Implemented CI/CD automation using Jenkins and GitHub.</p></div><div class="glass card reveal"><h3>Cloud IaC</h3><p>Provisioned AWS infrastructure using Terraform workflows.</p></div><div class="glass card reveal"><h3>Production Support</h3><p>Handled system troubleshooting, user access and hardware support.</p></div></div></section>
+
+    <section class="resume section"><div class="glass resume-box reveal"><h2>Download My Resume</h2><p>Get the latest resume PDF included with this portfolio.</p><a href="assets/resume.pdf" download class="btn primary">Download Resume</a></div></section>
+
+    <section class="contact section" id="contact"><div class="section-title reveal"><p>Contact</p><h2>Let us connect</h2></div><div class="contact-grid"><div class="glass card reveal-left"><h3>Contact Details</h3><p><b>Name:</b> J. Praveen</p><p><b>Email:</b> praveenjayakumar.0797@gmail.com</p><p><b>Phone:</b> +91 8867705315</p><p><b>Location:</b> India</p><div class="map">Google Map Placeholder</div></div><form class="glass contact-form reveal-right" id="contactForm"><input type="text" placeholder="Your Name" required><input type="email" id="email" placeholder="Your Email" required><textarea placeholder="Your Message" required></textarea><button class="btn primary" type="submit">Send Message</button><p id="formMsg"></p></form></div></section>
+  </main>
+
+  <footer class="footer"><div><h3>J. Praveen</h3><p>Thank you for visiting my portfolio.</p></div><div class="footer-links"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="https://github.com/jpraveen97">GitHub</a></div><p>© 2026 J. Praveen. All rights reserved.</p></footer>
+  <button id="backToTop" aria-label="Back to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
